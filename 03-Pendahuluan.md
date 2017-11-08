@@ -20,4 +20,7 @@ SOP atau yang sering disebut sebagai prosedur tetap (protap) adalah penetapan te
 6. Menunjukkan kinerja bahwa organisasi efisien dan dikelola dengan baik. 
 7. Menyediakan pedoman bagi setiap pegawai di unit pelayanan dalam melaksanakan pemberian pelayanan sehari-hari. 
 8. Menghindari tumpang tindih pelaksanaan tugas pemberian pelayanan. 
-9. Membantu penelusuran terhadap kesalahan-kesalahan prosedural dalam memberikan pelayanan. Menjamin proses pelayanan tetap berjalan dalam berbagai situasi. 
+9. Membantu penelusuran terhadap kesalahan-kesalahan prosedural dalam memberikan pelayanan. Menjamin proses pelayanan tetap berjalan dalam berbagai situasi.
+
+## 1.4. Prinsip-prinsip SOP
+Dalam PERMENPAN PER/21/M-PAN/11/2008 disebutkan bahwa penyusunan SOP harus memenuhi prinsip-prinsip antara lain: kemudahan dan kejelasan, efisiensi dan efektivitas, keselarasan, keterukuran, dimanis, berorientasi pada pengguna, kepatuhan hukum, dan kepastian hukum.
