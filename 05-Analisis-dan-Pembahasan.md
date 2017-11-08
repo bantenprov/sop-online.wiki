@@ -6,7 +6,7 @@ Adapun alat bantu *software* dan *hardware* dalam melakukan analisis dan desain 
 * Ubuntu 17.04
 * Typora (markdown)
 * Gliffy Diagram
-* 
+
 #### 3.1.2 *Hardware*
 Laptop dengan spesifikasi sebagai berikut:
 * Intel Celeron N2830 *Speed* 2.16 Ghz *Turbo Boost* 2.41 Ghz
