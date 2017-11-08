@@ -11,3 +11,13 @@ Terkait dengan sasaran tersebut kami bertujuan akan membangun standarisasi siste
 
 ## 1.3. Manfaat SOP
 SOP atau yang sering disebut sebagai prosedur tetap (protap) adalah penetapan tertulis mengenai apa yang harus dilakukan, kapan, dimana dan oleh siapa dan dibuat untuk menghindari terjadinya variasi dalam proses pelaksanaan kegiatan oleh pegawai yang akan mengganggu kinerja organisasi (instansi pemerintah) secara keseluruhan. SOP memiliki manfaat bagi organisasi antara lain (Permenpan No.PER/21/M-PAN/11/2008):
+
+1. Sebagai standarisasi cara yang dilakukan pegawai dalam menyelesaikan pekerjaan khusus, mengurangi kesalahan dan kelalaian. 
+2. SOP membantu staf menjadi lebih mandiri dan tidak tergantung pada intervensi manajemen, sehingga akan mengurangi keterlibatan pimpinan dalam pelaksanaan proses sehari-hari. 
+3. Meningkatkan akuntabilitas dengan mendokumentasikan tanggung jawab khusus dalam melaksanakan tugas. 
+4. Menciptakan ukuran standar kinerja yang akan memberikan pegawai. cara konkret untuk memperbaiki kinerja serta membantu mengevaluasi usaha yang telah dilakukan. 
+5. Menciptakan bahan-bahan training yang dapat membantu pegawai baru untuk cepat melakukan tugasnya.
+6. Menunjukkan kinerja bahwa organisasi efisien dan dikelola dengan baik. 
+7. Menyediakan pedoman bagi setiap pegawai di unit pelayanan dalam melaksanakan pemberian pelayanan sehari-hari. 
+8. Menghindari tumpang tindih pelaksanaan tugas pemberian pelayanan. 
+9. Membantu penelusuran terhadap kesalahan-kesalahan prosedural dalam memberikan pelayanan. Menjamin proses pelayanan tetap berjalan dalam berbagai situasi. 
