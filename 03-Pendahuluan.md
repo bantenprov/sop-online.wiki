@@ -24,3 +24,10 @@ SOP atau yang sering disebut sebagai prosedur tetap (protap) adalah penetapan te
 
 ## 1.4. Prinsip-prinsip SOP
 Dalam PERMENPAN PER/21/M-PAN/11/2008 disebutkan bahwa penyusunan SOP harus memenuhi prinsip-prinsip antara lain: kemudahan dan kejelasan, efisiensi dan efektivitas, keselarasan, keterukuran, dimanis, berorientasi pada pengguna, kepatuhan hukum, dan kepastian hukum.
+
+1. **Konsisten**, SOP harus dilaksanakan secara konsisten dari waktu ke waktu, oleh siapapun, dan dalam kondisi apapun oleh seluruh jajaran organisasi pemerintahan;
+2. **Komitmen**, SOP harus dilaksanakan dengan komitmen penuh dari seluruh jajaran organisasi, dari level yang paling rendah dan tertinggi;
+3. **Perbaikan berkelanjutan**; Pelaksanaan SOP harus terbuka terhadap penyempurnaan-penyempurnaan untuk memperoleh prosedur yang benar-benar efisien dan efektif;
+4. **Mengikat**, SOP harus mengikat pelaksana dalam melaksanakan tugasnya sesuai dengan prosedur standar yang telah ditetapkan;
+5. **Seluruh unsur memiliki peran penting**, Seluruh pegawai peran-peran tertentu dalam setiap prosedur yang distandarkan. Jika pegawai tertentu tidak melaksanakan perannya dengan baik, maka akan mengganggu keseluruhan proses, yang akhirnya juga berdampak pada proses penyelenggaraan pemerintahan;
+6. **Terdokumentasi dengan baik**, Seluruh prosedur yang telah distandarkan harus didokumentasikan dengan baik, sehingga dapat selalu dijadikan referensi bagi setiap mereka yang memerlukan.
