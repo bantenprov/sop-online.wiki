@@ -1,1 +1,1 @@
-[![cover](http://img.bangunbanten.com/cover/20171110_cover-sop.jpeg)](http://img.bangunbanten.com/cover/20171110_cover-sop.jpeg)
+[![cover](http://img.bangunbanten.com/cover2/20171110_cover-sop.jpeg)](http://img.bangunbanten.com/cover2/20171110_cover-sop.jpeg)
